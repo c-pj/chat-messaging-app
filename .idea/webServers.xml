@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="767231c9-73c5-48c2-97c3-ac32833d6eca" name="czat_main" url="http://localhost/czat_main">
+        <fileTransfer mountedRoot="C:\xampp\htdocs\czat_main" accessType="MOUNT" port="0" />
+      </webServer>
+    </option>
+  </component>
+</project>
